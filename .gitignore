@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.xcuserdatad/
+
+# Xcode build output
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage, if introduced later
+Pods/
+Carthage/Build/
+
+# Secrets and local Firebase config
+Resone/GoogleService-Info.plist
+GoogleService-Info.plist
+*.p8
+*.mobileprovision
+
+# Local environment files
+.env
+.env.*
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace/
